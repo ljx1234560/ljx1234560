@@ -1,5 +1,5 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1240" height="320" viewBox="0 0 1240 320" role="img" aria-labelledby="title">
-<title>Spatial perception and navigation · An illustrated route through a 3D map</title>
+<title>李家祥 · Jiaxiang Li — 3D Vision, Video Generation and Stereoscopic Displays</title>
 <defs>
   <linearGradient id="bg" x2="94%" y2="56%"><stop stop-color="#09192b"/><stop offset="1" stop-color="#0e3043"/></linearGradient>
   <linearGradient id="fade"><stop offset=".38" stop-color="black"/><stop offset=".59" stop-color="white"/></linearGradient>
@@ -515,6 +515,6 @@
 <path d="M0 -5V-13H8M20 -13H28V-5M0 5V13H8M20 13H28V5"/>
 <circle cx="14" r="4.5" stroke="none" fill="#69efce"/></g>
 <text x="103" y="71" fill="#77efd2" font-family="Consolas,monospace" font-weight="bold" letter-spacing="2.7" font-size="22">BUPT  /  @ljx1234560</text>
-<text x="53" y="178" fill="#f6fbff" font-size="84" font-weight="700" letter-spacing="-2">Jiangxia Li</text>
-<text x="58" y="240" fill="#c3dde7" font-size="30" font-weight="400">Visual Localization &amp; 3D Vision</text>
+<text x="54" y="174" fill="#f6fbff" font-family="Segoe UI,Microsoft YaHei,PingFang SC,Noto Sans CJK SC,Arial,sans-serif" font-size="61" font-weight="700" letter-spacing="-1.2">李家祥 · Jiaxiang Li</text>
+<text x="58" y="235" fill="#c3dde7" font-size="26" font-weight="400">3D Vision · Video Generation · 3D Displays</text>
 </g></g></svg>
